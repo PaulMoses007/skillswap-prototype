@@ -14,9 +14,7 @@ SkillSwap solves this problem by allowing students to:
 
 This project was developed as a university software prototype using React.js.
 
----
-
-# 🚀 Live Demo
+## 🚀 Live Demo
 
 🔗 Live Website:  
 https://skillswap-prototype-gamma.vercel.app
@@ -24,9 +22,7 @@ https://skillswap-prototype-gamma.vercel.app
 🔗 GitHub Repository:  
 https://github.com/PaulMoses007/skillswap-prototype
 
----
-
-# ✨ Features
+## ✨ Features
 
 - User Login Interface
 - Dashboard Overview
@@ -37,41 +33,77 @@ https://github.com/PaulMoses007/skillswap-prototype
 - Ratings & Reviews
 - Responsive User Interface
 
----
+## 🛠 Technologies Used
 
-# 🛠 Technologies Used
-
-## Frontend
+### Frontend
 - React.js
 - JavaScript
 - HTML5
 - CSS3
 
-## Deployment & Version Control
+### Deployment & Version Control
 - GitHub
 - Vercel
 
----
+## 📷 Prototype Screenshots
 
-# 📷 Prototype Screenshots
-
-## Dashboard
+### Dashboard
 Displays user statistics, credits, and quick overview.
 
-## Skills Page
+### Skills Page
 Users can browse available skills and book sessions.
 
-## Booking Page
+### Booking Page
 Allows students to schedule learning sessions.
 
-## Profile Page
+### Profile Page
 Shows user information, skills, and credit balance.
 
----
+## ⚙️ Installation & Setup
 
-# ⚙️ Installation & Setup
-
-## Clone Repository
+### Clone Repository
 
 ```bash
 git clone https://github.com/PaulMoses007/skillswap-prototype.git
+```
+
+### Navigate to Project Folder
+
+```bash
+cd skillswap-prototype
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Run Development Server
+
+```bash
+npm start
+```
+
+The application will run on:
+
+```bash
+http://localhost:3000
+```
+
+## 📚 Future Improvements
+
+- Backend Integration
+- MongoDB Database
+- Real Authentication System
+- Chat & Messaging
+- AI-Based Skill Recommendations
+- Mobile Application Version
+
+## 👨‍💻 Author
+
+Paul Moses
+
+## 📄 License
+
+This project was created for educational and academic purposes.
